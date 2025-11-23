@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: aqua;
+            width: 250px;
+            height: 350px;
+            align-items: center;
+            flex-wrap: wrap;
+            
+        }
+        img{
+            margin-top: 50%;
+            width: 100px;
+            height: 100px;
+            border: 2px solid brown;
+            text-align: center;
+            margin-left: 25%;
+        }
+        @media(max-width:500px) {
+            img{
+                border-radius: 60%;
+                width: 100px;
+                height: 100px;
+                border: 2px solid black;
+            }
+            .box{
+                background-color: blue;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="image1.jpg">
+    </div>
+    
+</body>
+</html>

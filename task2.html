@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zepto Header Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 40px;
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .logo {
+      width: 100px;
+      object-fit: contain;
+    }
+
+    .location-btn {
+      background: none;
+      border: none;
+      font-size: 20px;
+      color: #000;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-weight: 500;
+    }
+
+    .location-btn i {
+      font-size: 18px;
+    }
+
+   
+    .search-bar {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .search-bar i {
+      position: absolute;
+      left: 200px;
+      color: #777;
+      font-size: 20px;
+    }
+
+    .search-bar input {
+      width: 80%;
+      padding: 19px 50px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 17px;
+      transition: all 0.3s ease;
+    }
+
+    
+    .search-bar input:hover,
+    .search-bar input:focus {
+      border-color: #a100ff;
+      box-shadow: 0 0 8px rgba(161, 0, 255, 0.4);
+      outline: none;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .icon-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #000;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .icon-btn i {
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/13.31.2/images/header/primary-logo.svg" alt="Zepto Logo" class="logo">
+
+      <button class="location-btn">
+        
+        Select Location
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+    </div>
+
+    <div class="search-bar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder='Search for "kurkure", "apple juice", "chocolate box"...'>
+    </div>
+
+    <div class="header-right">
+      <button class="icon-btn">
+        <i class="fa-regular fa-user"></i>
+        <span>Login</span>
+      </button>
+
+      <button class="icon-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Cart</span>
+      </button>
+    </div>
+  </header>
+</body>
+</html>
